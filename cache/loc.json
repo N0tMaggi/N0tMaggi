@@ -37,7 +37,7 @@
   "N0tMaggi/N0tMaggi": {
     "added": 4222,
     "deleted": 334,
-    "oid": "ad5a27308c674d5137ac81e1977fd08c2e3d2bb6"
+    "oid": "c8ffcb13a45fba1393ade7d966aa0c79e217bb8f"
   },
   "N0tMaggi/OFFHUNTER": {
     "added": 161,
@@ -78,6 +78,11 @@
     "added": 8872,
     "deleted": 3236,
     "oid": "12a43075277b27685e78f9935adafe3e88c2d26b"
+  },
+  "N0tMaggi/maggi-stream": {
+    "added": 82904,
+    "deleted": 3501,
+    "oid": "c769b1094d7420411170741e0b7746868921e647"
   },
   "N0tMaggi/maggi-watermark-tool": {
     "added": 0,
